@@ -56,7 +56,7 @@ EMS/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone (https://github.com/Janhvi04/Employee-Management-System)
 ```
 
 2. Navigate to the project folder:
